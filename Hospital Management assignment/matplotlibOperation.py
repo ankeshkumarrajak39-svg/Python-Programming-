@@ -105,16 +105,16 @@ recovery = [90, 85, 75, 60, 95, 70, 80, 88, 55, 98]
 
 
 
-# plt.hist(age,
-#          bins=5,
-#          color='skyblue',
-#          edgecolor='black')
+plt.hist(age,
+         bins=5,
+         color='skyblue',
+         edgecolor='black')
 
-# plt.title("Patient Age Distribution")
-# plt.xlabel("Patient Age")
-# plt.ylabel("Number of Patients")
+plt.title("Patient Age Distribution")
+plt.xlabel("Patient Age")
+plt.ylabel("Number of Patients")
 
-# plt.show()
+plt.show()
 
 
 

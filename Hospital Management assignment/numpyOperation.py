@@ -120,7 +120,7 @@ recovery = [90, 85, 75, 60, 95, 70, 80, 88, 55, 98]
 
 # Q9. Count the number of patients whose recovery
 # percentage is below 70%.
-# ==================================================
+
 
 # below_70 = recovery < 70
 
